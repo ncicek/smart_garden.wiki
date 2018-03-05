@@ -1,12 +1,12 @@
 Welcome to the smart_garden wiki!
 
-Install git for windows
+### Install git for windows
 
     https://git-scm.com/download/win
     Download the exe file.
     Install it. You should be able to keep all of the default configurations.
 
-Run Git Bash
+### Run Git Bash
 
 If everything went well, you should be able to find "Git Bash" on your PC. Run it. Find a place on your computer to create a workspace. A workspace is what I call the folder in which you will have all stuff that we will eventually deliver for our lab. It will mirror our master branch (the files that we commit). Now run the following commands:
 
